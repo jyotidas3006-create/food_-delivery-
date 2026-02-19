@@ -1,6 +1,5 @@
-package com.fooddelivery.userservice.entity;
+package com.userservice.entity;
 
-import com.userservice.entity.User;
 import jakarta.persistence.*;
 import lombok.*;
 import java.time.LocalDateTime;

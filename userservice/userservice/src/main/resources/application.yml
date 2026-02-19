@@ -1,0 +1,9 @@
+spring:
+  security.oauth2.client:
+    registration:
+      google:
+        client-id: 972962843746-f60dqr7gce6s5bvs4274edld9b6okt0t.apps.googleusercontent.com
+        client-secret: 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
+        github:
+          client-id: Ov23liDNZOj6fRNAyIr7
+          client-secret: 7348245f6010707b73a9242b1fff741cf7bfa953

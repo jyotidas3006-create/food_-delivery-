@@ -10,13 +10,18 @@
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/unknown/lombok-unknown.jar" />
         </processorPath>
-        <module name="userservice" />
         <module name="deliveryservice" />
         <module name="analyticsservice" />
         <module name="paymentservice" />
-        <module name="notificationservice" />
         <module name="restaurantservice" />
+        <module name="notificationservice" />
         <module name="orderservice" />
+      </profile>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="userservice" />
       </profile>
     </annotationProcessing>
   </component>

@@ -1,6 +1,6 @@
 package com.userservice.type;
 
-public enum AuthProvider {
+public enum AuthProviderType {
     GOOGLE,
     GITHUB,
     FACEBOOK,
